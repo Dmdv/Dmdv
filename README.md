@@ -1,4 +1,4 @@
-### Dmitry Dyachkov
+### Dmitry
 
 Systems and trading infrastructure engineer in Hong Kong (23 years in systems, 10+ years in trading & exchange infrastructure, 5+ years in on-chain execution and blockchain systems).
 
