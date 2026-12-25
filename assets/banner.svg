@@ -24,11 +24,13 @@
     .cursor { animation: cursorBlink 1.06s steps(1) infinite; }
     .glow   { animation: breathe 4.8s ease-in-out infinite; }
     .scan   { animation: scan 7.5s linear infinite; }
+    .tape   { animation: tickerScroll 34s linear infinite; }
 
-    @keyframes led         { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
-    @keyframes cursorBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
-    @keyframes breathe     { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
-    @keyframes scan        { 0% { transform: translateY(-10px); } 100% { transform: translateY(350px); } }
+    @keyframes led          { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes cursorBlink  { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes breathe      { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+    @keyframes scan         { 0% { transform: translateY(-10px); } 100% { transform: translateY(350px); } }
+    @keyframes tickerScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-1539px); } }
 
     @media (prefers-reduced-motion: reduce) {
       .led,.cursor,.glow,.scan { animation: none; }
@@ -81,7 +83,6 @@
       <g class="tape mono" font-size="13.5" font-weight="500" letter-spacing="0.4">
         <text id="tapeOne" x="0" y="40" xml:space="preserve" fill="#9FB3B0">LOB <tspan fill="#E8F2F0">29.2M/s</tspan> <tspan fill="#1BE37B">▲</tspan>    p50 <tspan fill="#FFB020">41ns</tspan> <tspan fill="#1BE37B">▼</tspan>    STREAM <tspan fill="#E8F2F0">619.4M pkt/s</tspan> <tspan fill="#1BE37B">▲</tspan>    <tspan fill="#FFB020">1.61ns/pkt</tspan>    SPSC <tspan fill="#E8F2F0">171.8M ops/s</tspan> <tspan fill="#1BE37B">▲</tspan>    t2o <tspan fill="#FFB020">19.9ns</tspan> <tspan fill="#1BE37B">▼</tspan>    SHM IPC <tspan fill="#2BE6FF">2.10µs</tspan>    RUST <tspan fill="#1BE37B">●</tspan>    C++26 <tspan fill="#1BE37B">●</tspan>    ZIG <tspan fill="#2BE6FF">●</tspan>    OCAML <tspan fill="#FFB020">●</tspan>    AARCH64 <tspan fill="#2BE6FF">●</tspan>    </text>
         <text id="tapeTwo" x="1539" y="40" xml:space="preserve" fill="#9FB3B0">LOB <tspan fill="#E8F2F0">29.2M/s</tspan> <tspan fill="#1BE37B">▲</tspan>    p50 <tspan fill="#FFB020">41ns</tspan> <tspan fill="#1BE37B">▼</tspan>    STREAM <tspan fill="#E8F2F0">619.4M pkt/s</tspan> <tspan fill="#1BE37B">▲</tspan>    <tspan fill="#FFB020">1.61ns/pkt</tspan>    SPSC <tspan fill="#E8F2F0">171.8M ops/s</tspan> <tspan fill="#1BE37B">▲</tspan>    t2o <tspan fill="#FFB020">19.9ns</tspan> <tspan fill="#1BE37B">▼</tspan>    SHM IPC <tspan fill="#2BE6FF">2.10µs</tspan>    RUST <tspan fill="#1BE37B">●</tspan>    C++26 <tspan fill="#1BE37B">●</tspan>    ZIG <tspan fill="#2BE6FF">●</tspan>    OCAML <tspan fill="#FFB020">●</tspan>    AARCH64 <tspan fill="#2BE6FF">●</tspan>    </text>
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1539 0" dur="34s" repeatCount="indefinite"/>
       </g>
     </g>
 
