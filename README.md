@@ -16,7 +16,7 @@
 
 <br />
 
-Systems and trading infrastructure engineer (23 years in systems, 10+ years in trading &amp; exchange infrastructure). Focused on the hot path: matching engines, market-data pipelines, lock-free IPC, deterministic state machines, and reproducible latency benchmarks across **Rust**, **C++23/26**, **Zig**, **OCaml/OxCaml**, and **AArch64 assembly**.
+Systems &amp; trading infrastructure engineer (23 years in systems, 10+ years in trading &amp; exchange infrastructure, 5+ years on-chain). End-to-end architecture across matching engines, exchange cores, market-making &amp; arbitrage, risk and settlement invariants, oracle &amp; on-chain execution (Solana, EVM, Starknet), and verifiable compute (RISC-V zkVMs) — backed by deterministic state machines, lock-free IPC, and reproducible latency measurement.
 
 ### Selected Public Benchmarks
 
@@ -33,5 +33,5 @@ Systems and trading infrastructure engineer (23 years in systems, 10+ years in t
 
 <br />
 
-**Stack** &nbsp;—&nbsp; Rust · C++23/26 · Zig · AArch64 ASM · OCaml · Go · Python  
-**Domains** &nbsp;—&nbsp; Matching Engines · FIX / ITCH / OUCH · Lock-Free IPC · Solana &amp; EVM Execution · RISC-V zkVMs
+**Domains** &nbsp;—&nbsp; Exchange Cores &amp; Matching Engines · Market-Making &amp; Arbitrage · FIX / ITCH / OUCH · Lock-Free IPC · Solana, EVM &amp; Starknet Execution · RISC-V zkVMs  
+**Core Languages** &nbsp;—&nbsp; Rust · C++23/26 · Zig · Go · Python
